@@ -2,33 +2,29 @@
 
 A simple PHP API that generates dynamic GitHub badges showing your ProtonDB reports count in real-time.
 
-## Public API
-
-**Free to use!** This API is publicly available for anyone. Just replace `YOUR_USER_ID` with your ProtonDB user ID in the examples below.
-
 ## Usage
 
 ### In Markdown (README.md)
 ```markdown
-[![ProtonDB Reports](https://api.vladtop46.ru/anything/v1/badges/protondb.php?id=YOUR_USER_ID)](https://www.protondb.com/users/YOUR_USER_ID)
+[![ProtonDB Reports](https://your.domain/api/badges/protondb.php?id=YOUR_USER_ID)](https://www.protondb.com/users/YOUR_USER_ID)
 ```
 
 ### In HTML
 ```html
 <a href="https://www.protondb.com/users/YOUR_USER_ID">
-  <img src="https://api.vladtop46.ru/anything/v1/badges/protondb.php?id=YOUR_USER_ID" alt="ProtonDB Reports">
+  <img src="https://your.domain/api/badges/protondb.php?id=YOUR_USER_ID" alt="ProtonDB Reports">
 </a>
 ```
 
 ### Real Example
 
 ```markdown
-[![ProtonDB Reports](https://api.vladtop46.ru/anything/v1/badges/protondb.php?id=609457498)](https://www.protondb.com/users/609457498)
+[![ProtonDB Reports](https://your.domain/api/badges/protondb.php?id=609457498)](https://www.protondb.com/users/609457498)
 ```
 
 ## Live Demo
 
-[![ProtonDB Reports](https://api.vladtop46.ru/anything/v1/badges/protondb.php?id=609457498)](https://www.protondb.com/users/609457498)
+[![ProtonDB Reports](https://knocks.space/api/v1/anything/protondbbadge/?id=609457498)](https://www.protondb.com/users/609457498)
 
 ## API Parameters
 
@@ -50,7 +46,6 @@ A simple PHP API that generates dynamic GitHub badges showing your ProtonDB repo
 - **Error handling**: Shows "error" badge if API is unavailable or ID is invalid
 - **Fast response**: Lightweight PHP script with minimal dependencies
 - **GitHub integration**: Perfect for README files
-- **Public API**: Free to use for everyone
 - **Input validation**: Validates user ID format
 
 ## Error States
@@ -95,12 +90,6 @@ $BADGE_COLOR = 'red'; // or blue, green, yellow, etc.
 ```
 
 No additional configuration needed - users can pass their ID via the `?id=` parameter!
-
-## Rate Limiting
-
-Please be considerate when using the public API:
-- Don't make excessive requests
-- For high-traffic usage, consider self-hosting
 
 ## Contributing
 
